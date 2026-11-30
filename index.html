@@ -1,9 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <!-- Author: Aryan Shah | Date: 2026-11-30 -->
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Aryan Shah">
   <meta name="description" content="GENESIS Genetic Counselling — personalised genetic guidance with science, clarity and compassion.">
+  <meta property="og:title" content="GENESIS | Genetic Counselling">
+  <meta property="og:description" content="Personalised online genetic counselling with Miss Richa Malvi. Making genetics understandable and healthcare personal.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23315c4d'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Georgia,serif' font-size='32' fill='%23ffffff'%3EG%3C/text%3E%3C/svg%3E">
   <title>GENESIS | Genetic Counselling</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,13 +20,20 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="#home" aria-label="GENESIS home">
-      <span class="brand-mark">⌬</span>
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/><path d="M17 6l-2.5-2.5"/><path d="M14 8l-1-1"/><path d="M7 18l2.5 2.5"/><path d="M3.5 14.5l.5.5"/><path d="M20 9l.5.5"/><path d="M6.5 12.5l1 1"/><path d="M16.5 10.5l1 1"/><path d="M10 16l1.5 1.5"/></svg>
+      </span>
       <span><strong>GENESIS</strong><small>GENETIC COUNSELLING</small></span>
     </a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-    <nav class="main-nav" id="mainNav">
-      <a href="#about">About</a><a href="#counselor">Counselor</a><a href="#services">Services</a>
-      <a href="#expertise">Expertise</a><a href="#conditions">Conditions</a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mainNav">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="Primary">
+      <a href="#about">About</a>
+      <a href="#counsellor">Counsellor</a>
+      <a href="#services">Services</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#conditions">Conditions</a>
     </nav>
     <a class="button button-small header-cta" href="#booking">Book Appointment ↗</a>
   </div>
@@ -31,7 +44,7 @@
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">GENETICS · SCIENCE · COMPASSION</p>
-      <h1>Genetic counseling beyond the diagnosis <em>towards understanding.</em></h1>
+      <h1>Genetic counselling beyond the diagnosis <em>towards understanding.</em></h1>
       <p class="hero-subtitle">The future of healthcare begins with understanding your genes.</p>
       <p class="body-copy">We help individuals and families understand genetic risks, explore diagnostic possibilities and make informed healthcare decisions with confidence.</p>
       <a class="button" href="#booking">Book Your Consultation →</a>
@@ -39,22 +52,24 @@
       <p class="quote-caption">Your genes may tell a story. Let us help you understand it.</p>
     </div>
     <div class="hero-image-wrap">
-      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1100&q=85" alt="Healthcare professional supporting a patient">
+      <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1100&q=85" width="1100" height="733" alt="Healthcare professional supporting a patient">
       <div class="image-caption"><strong>Your story deserves understanding.</strong><span>Care that combines science with compassion.</span></div>
     </div>
   </div>
 </section>
 
-<section class="trust-strip">
+<section class="trust-strip" aria-label="Core pillars">
   <div class="container trust-grid">
-    <span>⌬ Genetic risk assessment</span><span>♡ Personalised guidance</span>
-    <span>✧ Test interpretation</span><span>◇ Informed choices</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> Genetic risk assessment</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Personalised guidance</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg> Test interpretation</span>
+    <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Informed choices</span>
   </div>
 </section>
 
 <section class="section" id="about">
   <div class="container split-grid">
-    <img class="section-photo" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" alt="Modern clinical consultation">
+    <img class="section-photo" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=85" width="1000" height="667" loading="lazy" alt="Modern clinical consultation">
     <div>
       <p class="eyebrow">ABOUT GENESIS</p>
       <h2>Making genetics understandable. <em>Making healthcare personal.</em></h2>
@@ -66,25 +81,31 @@
   </div>
 </section>
 
-<section class="section section-muted" id="counselor">
+<section class="section section-muted" id="counsellor">
   <div class="container">
-    <div class="section-heading"><p class="eyebrow">MEET YOUR COUNSELOR</p><h2>Miss Richa Malvi</h2><p>Founder &amp; Genetic Counselor</p></div>
+    <div class="section-heading"><p class="eyebrow">MEET YOUR COUNSELLOR</p><h2>Miss Richa Malvi</h2><p>Founder &amp; Genetic Counsellor</p></div>
     <div class="split-grid counselor-grid">
       <div>
-        <img class="counselor-photo" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=85" alt="Professional healthcare team meeting">
+        <img class="counselor-photo" src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&w=1000&q=85" width="1000" height="667" loading="lazy" alt="Miss Richa Malvi, Genetic Counsellor">
         <div class="founder-quote"><p>“Decoding genes, understanding lives, empowering choices.”</p><span>My journey began with curiosity about the science of genes. My purpose is to make that science meaningful for individuals and families.</span></div>
       </div>
       <div class="credentials">
-        <article class="info-card"><p class="eyebrow">ACADEMIC BACKGROUND</p>
-          <h3>Post Graduate Diploma in Genetic Counseling</h3><p>Kamineni Hospitals, Hyderabad</p>
-          <h3>M.Sc. Genetic Engineering</h3><p>Dr. D. Y. Patil University, Mumbai</p>
-          <h3>B.Sc. Biotechnology</h3><p>Indore Indira School of Career Studies, DAVV University</p>
+        <article class="info-card">
+          <p class="eyebrow">ACADEMIC BACKGROUND</p>
+          <ul class="credential-list">
+            <li><h3>Post Graduate Diploma in Genetic Counselling</h3><p>Kamineni Hospitals, Hyderabad</p></li>
+            <li><h3>M.Sc. Genetic Engineering</h3><p>Dr. D. Y. Patil University, Mumbai</p></li>
+            <li><h3>B.Sc. Biotechnology</h3><p>Indore Indira School of Career Studies, DAVV University</p></li>
+          </ul>
         </article>
-        <article class="info-card"><p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
-          <h3>Executive Genetic Counselor</h3><p>Agilus Diagnostics, Mumbai</p>
-          <h3>Genome Analyst</h3><p>MedGenome Labs Limited</p>
-          <h3>Scientific Assistant</h3><p>Lilac Insights Private Limited</p>
-          <h3>Research &amp; Development Officer</h3><p>Meril Life Sciences Private Limited</p>
+        <article class="info-card">
+          <p class="eyebrow">PROFESSIONAL EXPERIENCE</p>
+          <ul class="credential-list">
+            <li><h3>Executive Genetic Counsellor</h3><p>Agilus Diagnostics, Mumbai</p></li>
+            <li><h3>Genome Analyst</h3><p>MedGenome Labs Limited</p></li>
+            <li><h3>Scientific Assistant</h3><p>Lilac Insights Private Limited</p></li>
+            <li><h3>Research &amp; Development Officer</h3><p>Meril Life Sciences Private Limited</p></li>
+          </ul>
         </article>
       </div>
     </div>
@@ -93,87 +114,156 @@
 
 <section class="section">
   <div class="container">
-    <div class="section-heading"><p class="eyebrow">UNDERSTAND THE PROCESS</p><h2>The Power of Genetic Counseling</h2></div>
-    <p class="body-copy centered-copy">Genetic counseling helps individuals and families understand inherited conditions, evaluate genetic risks, explore testing options and interpret results. It bridges the gap between complex genomic science and meaningful healthcare decisions.</p>
+    <div class="section-heading"><p class="eyebrow">UNDERSTAND THE PROCESS</p><h2>The Power of Genetic Counselling</h2></div>
+    <p class="body-copy centered-copy">Genetic counselling helps individuals and families understand inherited conditions, evaluate genetic risks, explore testing options and interpret results. It bridges the gap between complex genomic science and meaningful healthcare decisions.</p>
     <div class="card-grid three">
-      <article class="feature-card"><span class="feature-icon">⌕</span><h3>Risk Assessment</h3><p>Review personal and family history to evaluate potential inherited risks.</p></article>
-      <article class="feature-card"><span class="feature-icon">⌬</span><h3>Testing Guidance</h3><p>Understand suitable genetic testing options, benefits and limitations.</p></article>
-      <article class="feature-card"><span class="feature-icon">▤</span><h3>Results Interpretation</h3><p>Understand positive, negative, uncertain and complex findings.</p></article>
-      <article class="feature-card"><span class="feature-icon">♧</span><h3>Family Guidance</h3><p>Explore inheritance patterns and recurrence risks with clarity.</p></article>
-      <article class="feature-card"><span class="feature-icon">✧</span><h3>Informed Decisions</h3><p>Consider medical and reproductive choices with appropriate guidance.</p></article>
-      <article class="feature-card feature-card-dark"><h3>Knowledge empowers choices.</h3><p>Start a conversation with our counselor.</p><a href="#booking">Book now →</a></article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg></span>
+        <h3>Risk Assessment</h3><p>Review personal and family history to evaluate potential inherited risks.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 3h6"/><path d="M10 3v6.5L5.5 18a2 2 0 0 0 1.7 3h9.6a2 2 0 0 0 1.7-3L14 9.5V3"/></svg></span>
+        <h3>Testing Guidance</h3><p>Understand suitable genetic testing options, benefits and limitations.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></span>
+        <h3>Results Interpretation</h3><p>Understand positive, negative, uncertain and complex findings.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span>
+        <h3>Family Guidance</h3><p>Explore inheritance patterns and recurrence risks with clarity.</p>
+      </article>
+      <article class="feature-card">
+        <span class="feature-icon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></span>
+        <h3>Informed Decisions</h3><p>Consider medical and reproductive choices with appropriate guidance.</p>
+      </article>
+      <article class="feature-card feature-card-dark">
+        <h3>Knowledge empowers choices.</h3>
+        <p>Start a conversation with our counsellor.</p>
+        <a href="#booking">Book now →</a>
+      </article>
     </div>
   </div>
 </section>
 
 <section class="section section-muted" id="services">
-  <div class="container"><div class="section-heading"><p class="eyebrow">HOW WE CAN HELP</p><h2>Our Counselling Services</h2></div>
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow">HOW WE CAN HELP</p><h2>Our Counselling Services</h2></div>
     <div class="card-grid three" id="serviceCards"></div>
   </div>
 </section>
 
 <section class="section" id="expertise">
-  <div class="container"><div class="section-heading"><p class="eyebrow">CLINICAL INTERESTS</p><h2>Areas of Expertise</h2><p>Genetic conditions across multiple clinical specialties.</p></div>
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow">CLINICAL INTERESTS</p><h2>Areas of Expertise</h2><p>Genetic conditions across multiple clinical specialties.</p></div>
     <div class="area-grid" id="areaGrid"></div>
     <div class="focus-box"><h3>Specialised areas of focus</h3><div class="pill-list" id="focusList"></div></div>
   </div>
 </section>
 
 <section class="section section-muted" id="conditions">
-  <div class="container"><div class="section-heading"><p class="eyebrow">EXPLORE AND UNDERSTAND</p><h2>Common Genetic Conditions</h2><p>Explore selected conditions where genetic counseling may provide helpful guidance.</p></div>
-    <div class="filter-list" id="conditionFilters"></div><div class="card-grid three" id="conditionCards"></div>
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow">EXPLORE AND UNDERSTAND</p><h2>Common Genetic Conditions</h2><p>Explore selected conditions where genetic counselling may provide helpful guidance.</p></div>
+    <div class="filter-list" id="conditionFilters" role="group" aria-label="Filter genetic conditions"></div>
+    <div class="card-grid three" id="conditionCards"></div>
     <p class="disclaimer">Educational information only. Individual diagnosis and care require appropriate clinical assessment.</p>
   </div>
 </section>
 
 <section class="section booking-section" id="booking">
-  <div class="container"><div class="section-heading"><p class="eyebrow">START YOUR JOURNEY</p><h2>Book an Online Consultation</h2><p>Share your preferred consultation details and continue to the appointment calendar.</p></div>
+  <div class="container">
+    <div class="section-heading"><p class="eyebrow">START YOUR JOURNEY</p><h2>Book an Online Consultation</h2><p>Select your preferred date and 30-minute time slot to confirm your consultation.</p></div>
     <div class="booking-layout">
-      <aside class="booking-aside"><p class="eyebrow">GENESIS</p><h2>Let's understand your genetic story together.</h2><p>Personalised online counselling with Miss Richa Malvi.</p>
-        <ul><li>♡ Patient-centred guidance</li><li>⌬ Evidence-based information</li><li>◷ Appointment by confirmation</li></ul>
+      <aside class="booking-aside">
+        <p class="eyebrow">GENESIS</p>
+        <h2>Let's understand your genetic story together.</h2>
+        <p>Personalised 30-minute online counselling with Miss Richa Malvi.</p>
+        <ul>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg> Patient-centred guidance</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> Evidence-based information</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg> 30-minute instant confirmation</li>
+        </ul>
         <blockquote>“Your genes, your story, your choices.”</blockquote>
       </aside>
-      <form class="booking-form" id="bookingForm">
+      <form class="booking-form" id="bookingForm" novalidate>
         <div class="form-field"><label for="patientName">Patient's Name *</label><input id="patientName" name="name" required autocomplete="name" placeholder="Full name"></div>
         <div class="form-row">
-          <div class="form-field"><label for="phone">Contact Number *</label><input id="phone" name="phone" type="tel" required placeholder="+91..." autocomplete="tel"></div>
-          <div class="form-field"><label for="whatsapp">WhatsApp Number</label><input id="whatsapp" name="whatsapp" type="tel" placeholder="+91..."></div>
+          <div class="form-field"><label for="phone">Contact Number *</label><input id="phone" name="phone" type="tel" required placeholder="+91 98765 43210" autocomplete="tel"></div>
+          <div class="form-field"><label for="whatsapp">WhatsApp Number</label><input id="whatsapp" name="whatsapp" type="tel" placeholder="+91 98765 43210"></div>
         </div>
         <div class="form-field"><label for="email">Email *</label><input id="email" name="email" type="email" required placeholder="Email address" autocomplete="email"></div>
         <div class="form-field"><label for="service">Consultation Type *</label><select id="service" name="service" required><option value="">Select service</option></select></div>
         <div class="form-row">
           <div class="form-field"><label for="date">Preferred Date *</label><input id="date" name="date" type="date" required></div>
-          <div class="form-field"><label for="time">Preferred Time *</label><select id="time" name="time" required><option value="">Choose time</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option><option>05:00 PM</option></select></div>
+          <div class="form-field"><label for="time">Preferred Time (30 min slot) *</label><select id="time" name="time" required><option value="">Choose time</option></select></div>
         </div>
         <div class="form-field"><label for="symptoms">Medical Complaints / Symptoms *</label><textarea id="symptoms" name="symptoms" rows="4" required placeholder="Briefly describe your reason for consultation. Avoid sharing unnecessary sensitive details."></textarea></div>
         <label class="consent"><input type="checkbox" required><span>I consent to being contacted about my appointment and understand this form is not an emergency service.</span></label>
-        <button class="button submit-button" type="submit">Continue to Appointment Booking →</button>
+        <button class="button submit-button" type="submit">Confirm Appointment →</button>
         <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
-        <p class="form-note">Submitting this demo form does not create a confirmed appointment. Calendar booking must be configured by the website owner.</p>
+        <p class="form-note">You will receive an email confirmation, Google Meet link, and cancellation link once your slot is booked.</p>
       </form>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="container faq-container"><div class="section-heading"><p class="eyebrow">QUESTIONS AND ANSWERS</p><h2>Frequently Asked Questions</h2></div><div id="faqList"></div></div>
+  <div class="container faq-container">
+    <div class="section-heading"><p class="eyebrow">QUESTIONS AND ANSWERS</p><h2>Frequently Asked Questions</h2></div>
+    <div id="faqList"></div>
+  </div>
 </section>
 
-<section class="closing-cta"><div class="container"><h2>Understanding begins with a conversation.</h2><p>Your genetic journey deserves clarity and compassion.</p><a class="button button-light" href="#booking">Request Consultation →</a></div></section>
+<section class="closing-cta">
+  <div class="container">
+    <h2>Understanding begins with a conversation.</h2>
+    <p>Your genetic journey deserves clarity and compassion.</p>
+    <a class="button button-light" href="#booking">Request Consultation →</a>
+  </div>
+</section>
 </main>
 
-<footer class="site-footer"><div class="container footer-grid">
-  <div><a class="brand footer-brand" href="#home"><span class="brand-mark">⌬</span><span><strong>GENESIS</strong><small>GENETIC COUNSELLING</small></span></a><p>Making genetics understandable. Making healthcare personal.</p></div>
-  <div><h3>Explore</h3><a href="#about">About</a><a href="#counselor">Counselor</a><a href="#services">Services</a><a href="#conditions">Conditions</a></div>
-  <div><h3>Contact</h3><p>Phone: To be added</p><p>Email: To be added</p><p>WhatsApp: To be added</p></div>
-</div><div class="container footer-bottom">© <span id="year"></span> GENESIS Genetic Counselling. All rights reserved.<p>Educational information does not replace individual medical advice or diagnosis.</p></div></footer>
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <a class="brand footer-brand" href="#home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 15c6.667-6 13.333 0 20-6"/><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"/><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"/></svg>
+        </span>
+        <span><strong>GENESIS</strong><small>GENETIC COUNSELLING</small></span>
+      </a>
+      <p>Making genetics understandable. Making healthcare personal.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <a href="#about">About</a>
+      <a href="#counsellor">Counsellor</a>
+      <a href="#services">Services</a>
+      <a href="#conditions">Conditions</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <p>Phone: To be added</p>
+      <p>Email: To be added</p>
+      <p>WhatsApp: To be added</p>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © <span id="year"></span> GENESIS Genetic Counselling. All rights reserved.
+    <p>Educational information does not replace individual medical advice or diagnosis.</p>
+  </div>
+</footer>
 
-<button class="chat-button" id="chatButton" aria-expanded="false">✉ Chat with us</button>
+<button class="chat-button" id="chatButton" type="button" aria-expanded="false" aria-controls="chatPanel">
+  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+  Chat with us
+</button>
 <aside class="chat-panel" id="chatPanel" aria-label="GENESIS assistant">
-  <div class="chat-heading"><strong>GENESIS Assistant</strong><button id="chatClose" aria-label="Close chat">×</button></div>
-  <p>Welcome to GENESIS! Explore our counselling services or request an appointment with our genetic counselor.</p>
+  <div class="chat-heading"><strong>GENESIS Assistant</strong><button id="chatClose" type="button" aria-label="Close chat">×</button></div>
+  <p>Welcome to GENESIS! Explore our counselling services or request an appointment with our genetic counsellor.</p>
   <a class="button" href="#booking" id="chatBook">Book Consultation →</a>
 </aside>
+
 <script src="script.js"></script>
 </body>
 </html>
