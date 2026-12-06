@@ -4,7 +4,7 @@
  * Date: 2026-11-30
  */
 
-const BOOKING_API_URL = "https://script.google.com/macros/s/AKfycbxtdGifBIEwHs0UEk0V0YkDF51XZQiJDkqstFKP8tuXurUW_hfaWHtbDBmZc8xLPjDI/exec";
+const BOOKING_API_URL = "https://script.google.com/macros/s/AKfycbwDicyGso96Qls37Sxyvbut-c7sJXkjmppaYx630N1x5X7iB_YUDhcD63mo6lToQYo/exec";
 const MAX_ADVANCE_DAYS = 60;
 
 const TIME_SLOTS = [
